@@ -1,0 +1,9 @@
+{
+  "name": "test-template",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "init": "node scripts/init-project.js",
+    "deploy:check": "node scripts/deploy-check.js"
+  }
+}
